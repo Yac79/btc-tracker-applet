@@ -29,7 +29,7 @@ Developed by **ya3c**. Focused on creating simple, transparent, and open-source 
 ## Support the Project
 If you find this applet useful and would like to support its development, you can send a donation to the following Bitcoin address:
 
-**BTC Address**: bc1qpzcl5hgvzmetvhm63ztmdhrc2z840qcwj08q5p
+**BTC Address**: bc1qegh76fj6e7jew4vuvt2ga0ugmu3yzqmtxjuxnk
 
 Every satoshi is greatly appreciated! Thank you for supporting open-source software.
 
